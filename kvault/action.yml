@@ -1,6 +1,6 @@
 name: KVault
 description: Fetch secrets from a KVault instance with the workflow's GitHub OIDC token, mask them and export them as environment variables.
-author: get-everything-cloud
+author: hsuk-io
 
 inputs:
   url:

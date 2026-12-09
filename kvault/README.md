@@ -15,7 +15,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - uses: get-everything-cloud/github-actions/kvault@kvault/v1.0.0
+      - uses: hsuk-io/github-actions/kvault@kvault/v1.0.0
         with:
           url: https://vault.example.com
           audience: kvault-example

@@ -1,6 +1,6 @@
-# get-everything-cloud / github-actions
+# hsuk-io / github-actions
 
-Reusable GitHub Actions maintained by get-everything-cloud. Each action lives in its own folder, has its own README, and is versioned on its own, so you can adopt one without taking on the others.
+Reusable GitHub Actions maintained by hsuk-io. Each action lives in its own folder, has its own README, and is versioned on its own, so you can adopt one without taking on the others.
 
 ## Available actions
 
@@ -21,7 +21,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: get-everything-cloud/github-actions/kvault@kvault/v1.0.0
+      - uses: hsuk-io/github-actions/kvault@kvault/v1.0.0
         with:
           url: https://vault.example.com
           audience: kvault-example
@@ -50,7 +50,7 @@ Version numbers follow [Semantic Versioning](https://semver.org/): a major bump 
 For workflows that handle secrets, pin to a full commit SHA rather than a tag, because a tag can be moved:
 
 ```yaml
-- uses: get-everything-cloud/github-actions/kvault@<commit-sha> # kvault/v1.0.0
+- uses: hsuk-io/github-actions/kvault@<commit-sha> # kvault/v1.0.0
 ```
 
 Dependabot and Renovate can keep SHA pins up to date.
